@@ -60,11 +60,11 @@ export default function Home() {
             <Text style={styles.specialityText2}>Escolha uma Barbearia</Text>
 
             {/* Cards */}
-            <View style={styles.card}>
+            <View style={styles.card}>  
                 <View style={styles.cardItem}>
                     <View style={styles.cardItemImage}>
                         <Image
-                            source={require('@/assets/images/card/19.png')}
+                            source={require('@/assets/images/card/01.png')}
                             style={styles.image}
                         />
 
@@ -77,6 +77,29 @@ export default function Home() {
                     <View style={styles.cardItemDescription}>
                         <Text style={styles.cardItemTitulo}>Gilson's Barber</Text>
                         <Text style={styles.cardItemEndereco}>Rua Paulista N. 222</Text>
+                    </View>
+                        
+                    <Pressable style={styles.cardBtn}>
+                        <Text style={styles.cardBtnText}>Agendar Agora!</Text>  
+                    </Pressable>
+                </View>
+
+                <View style={styles.cardItem}>
+                    <View style={styles.cardItemImage}>
+                        <Image
+                            source={require('@/assets/images/card/20.png')}
+                            style={styles.image}
+                        />
+
+                        <View style={styles.cardItemStar}>
+                            <Ionicons name="star" size={12} style={styles.itemStar} />
+                            <Text style={{ color: "white" }}>5.0</Text>
+                        </View>
+                    </View>
+
+                    <View style={styles.cardItemDescription}>
+                        <Text style={styles.cardItemTitulo}>Barber Bravos</Text>
+                        <Text style={styles.cardItemEndereco}>Avenida Brasil</Text>
                     </View>
                         
                     <Pressable style={styles.cardBtn}>
@@ -224,20 +247,22 @@ const styles = StyleSheet.create({
         position: "relative"
     },
     cardItemStar: {
-        width: 60,
         top: 7,
+        gap: 5,
+        left: 7,
+        width: 60,
         padding: 6,
+        color: "#FFF",
         borderRadius: 10,
         flexDirection: "row",
-        gap: 5,
-        justifyContent: "center",
-        alignContent: "center",
-        color: "#FFF",
-        backgroundColor: "#5511DD",
         position: "absolute",
-        right: 10,
+        alignContent: "center",
+        justifyContent: "center",
+        backgroundColor: "#5511DD"
     },
     itemStar: {
+        paddingTop: 1.5,
+        fontSize: 14.8,
         color: "white"
     },
     cardItemDescription: {
@@ -259,6 +284,7 @@ const styles = StyleSheet.create({
         backgroundColor: "#1D1D1D"
     },
     cardBtnText: {
-        color: "#CCC"
-    },
+        color: "#CCC",
+        textAlign: "center"
+    }
 });
